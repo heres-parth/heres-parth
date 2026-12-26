@@ -1,7 +1,8 @@
 - 👋 Hi, I’m Parth Aland
-- 👀 I’m interested in GenAI, Machine Learning, Deep Learning and NLP
-- 🌱 I’m currently learning GenAI
+- 👀 I’m interested in GenAI, Machine Learning, Deep Learning, NLP, Medical Imaging
 - 💞️ I’m looking to collaborate on AI
+- 📃 **4 Research Papers**
+- **TELEMEDICON 2026 Hackathon Winner - 2nd Position**
 - 💬 Ask me about Machine Learning, Deep Learning and NLP
 - 📫 How to reach me -> LinkedIn : www.linkedin.com/in/parthaland/,
                          Mail : alandparth@gmail.com
